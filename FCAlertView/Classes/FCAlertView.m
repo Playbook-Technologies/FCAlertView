@@ -1138,8 +1138,12 @@
 
 +(NSBundle *)getResourcesBundle
 {
+#if SWIFT_PACKAGE
+    return SWIFTPM_MODULE_BUNDLE;
+#else
     NSBundle *bundle = [NSBundle bundleWithURL:[[NSBundle bundleForClass:[self class]] URLForResource:@"FCAlertView" withExtension:@"bundle"]];
     return bundle;
+#endif
 }
 
 -(UIImage *)loadImageFromResourceBundle:(NSString *)imageName

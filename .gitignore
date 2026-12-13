@@ -1,0 +1,8 @@
+# Swift Package Manager build and index output
+.build/
+
+# Xcode's settings for the package when opened as Package.swift
+.swiftpm/
+
+# Finder folder metadata
+.DS_Store
